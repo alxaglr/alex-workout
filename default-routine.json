@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "name": "Rutina de ejemplo · Torso / Pierna",
+  "goal": "Hipertrofia",
+  "notes": "Rutina de ejemplo para probar la app. Se sustituirá por tu rutina personalizada. Progresión doble: cuando completes todas las series en el máximo del rango, sube 2,5 kg.",
+  "days": [
+    {
+      "weekday": 1,
+      "name": "Torso A",
+      "focus": "Pecho, espalda y hombro",
+      "exercises": [
+        { "name": "Press de banca con barra", "muscleGroup": "Pecho", "equipment": "Barra", "sets": 4, "repsMin": 6, "repsMax": 10, "restSeconds": 120, "targetRPE": 8, "notes": "Escápulas retraídas y pies firmes." },
+        { "name": "Remo con barra", "muscleGroup": "Espalda", "equipment": "Barra", "sets": 4, "repsMin": 8, "repsMax": 10, "restSeconds": 120, "targetRPE": 8, "notes": "" },
+        { "name": "Press militar con mancuernas", "muscleGroup": "Hombro", "equipment": "Mancuernas", "sets": 3, "repsMin": 8, "repsMax": 12, "restSeconds": 90, "notes": "" },
+        { "name": "Jalón al pecho", "muscleGroup": "Espalda", "equipment": "Polea", "sets": 3, "repsMin": 10, "repsMax": 12, "restSeconds": 90, "notes": "" },
+        { "name": "Curl de bíceps con barra", "muscleGroup": "Bíceps", "equipment": "Barra", "sets": 3, "repsMin": 10, "repsMax": 12, "restSeconds": 60, "notes": "" },
+        { "name": "Extensión de tríceps en polea", "muscleGroup": "Tríceps", "equipment": "Polea", "sets": 3, "repsMin": 10, "repsMax": 15, "restSeconds": 60, "notes": "" }
+      ]
+    },
+    {
+      "weekday": 2,
+      "name": "Pierna A",
+      "focus": "Cuádriceps y glúteo",
+      "exercises": [
+        { "name": "Sentadilla con barra", "muscleGroup": "Cuádriceps", "equipment": "Barra", "sets": 4, "repsMin": 6, "repsMax": 8, "restSeconds": 150, "targetRPE": 8, "notes": "Profundidad hasta paralelo o más." },
+        { "name": "Peso muerto rumano", "muscleGroup": "Isquiotibiales", "equipment": "Barra", "sets": 3, "repsMin": 8, "repsMax": 10, "restSeconds": 120, "notes": "" },
+        { "name": "Prensa de piernas", "muscleGroup": "Cuádriceps", "equipment": "Máquina", "sets": 3, "repsMin": 10, "repsMax": 12, "restSeconds": 90, "notes": "" },
+        { "name": "Hip thrust", "muscleGroup": "Glúteo", "equipment": "Barra", "sets": 3, "repsMin": 8, "repsMax": 12, "restSeconds": 90, "notes": "" },
+        { "name": "Elevación de gemelos de pie", "muscleGroup": "Gemelo", "equipment": "Máquina", "sets": 4, "repsMin": 12, "repsMax": 15, "restSeconds": 60, "notes": "" },
+        { "name": "Plancha", "muscleGroup": "Core", "equipment": "Peso corporal", "sets": 3, "repsMin": 30, "repsMax": 45, "restSeconds": 45, "notes": "Repeticiones = segundos." }
+      ]
+    },
+    {
+      "weekday": 4,
+      "name": "Torso B",
+      "focus": "Espalda, pecho y brazos",
+      "exercises": [
+        { "name": "Dominadas", "muscleGroup": "Espalda", "equipment": "Peso corporal", "sets": 4, "repsMin": 6, "repsMax": 10, "restSeconds": 120, "notes": "" },
+        { "name": "Press inclinado con mancuernas", "muscleGroup": "Pecho", "equipment": "Mancuernas", "sets": 4, "repsMin": 8, "repsMax": 12, "restSeconds": 90, "notes": "" },
+        { "name": "Remo en polea baja", "muscleGroup": "Espalda", "equipment": "Polea", "sets": 3, "repsMin": 10, "repsMax": 12, "restSeconds": 90, "notes": "" },
+        { "name": "Elevaciones laterales", "muscleGroup": "Hombro", "equipment": "Mancuernas", "sets": 4, "repsMin": 12, "repsMax": 15, "restSeconds": 60, "notes": "" },
+        { "name": "Curl martillo", "muscleGroup": "Bíceps", "equipment": "Mancuernas", "sets": 3, "repsMin": 10, "repsMax": 12, "restSeconds": 60, "notes": "" },
+        { "name": "Fondos en paralelas", "muscleGroup": "Tríceps", "equipment": "Peso corporal", "sets": 3, "repsMin": 8, "repsMax": 12, "restSeconds": 90, "notes": "" }
+      ]
+    },
+    {
+      "weekday": 5,
+      "name": "Pierna B",
+      "focus": "Cadena posterior",
+      "exercises": [
+        { "name": "Peso muerto", "muscleGroup": "Isquiotibiales", "equipment": "Barra", "sets": 3, "repsMin": 5, "repsMax": 6, "restSeconds": 180, "targetRPE": 8, "notes": "" },
+        { "name": "Zancadas búlgaras", "muscleGroup": "Glúteo", "equipment": "Mancuernas", "sets": 3, "repsMin": 8, "repsMax": 10, "restSeconds": 90, "notes": "Por pierna." },
+        { "name": "Curl femoral tumbado", "muscleGroup": "Isquiotibiales", "equipment": "Máquina", "sets": 3, "repsMin": 10, "repsMax": 12, "restSeconds": 75, "notes": "" },
+        { "name": "Extensión de cuádriceps", "muscleGroup": "Cuádriceps", "equipment": "Máquina", "sets": 3, "repsMin": 12, "repsMax": 15, "restSeconds": 60, "notes": "" },
+        { "name": "Elevación de piernas colgado", "muscleGroup": "Core", "equipment": "Peso corporal", "sets": 3, "repsMin": 10, "repsMax": 15, "restSeconds": 60, "notes": "" }
+      ]
+    }
+  ]
+}
